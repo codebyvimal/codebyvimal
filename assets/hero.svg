@@ -1,42 +1,16 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="340" viewBox="0 0 960 340" role="img" aria-labelledby="title desc">
-<title id="title">Vimal Prasath — Curiosity first. Code follows.</title>
-<desc id="desc">An animated terminal and orbital diagram. Exploring AI, building useful tools, and learning through discovery.</desc>
-<defs>
- <radialGradient id="glow"><stop stop-color="#57368a" stop-opacity=".35"/><stop offset="1" stop-color="#0d1117" stop-opacity="0"/></radialGradient>
- <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#202a38" stroke-width=".6"/></pattern>
- <clipPath id="type"><rect class="reveal" x="48" y="214" width="590" height="32"/></clipPath>
-</defs>
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="176" viewBox="0 0 880 176" role="img" aria-labelledby="title desc">
+<title id="title">Vimal Prasath · codebyvimal</title>
+<desc id="desc">Terminal: whoami — Vimal Prasath. Learning AI. Building tools. Linux.</desc>
 <style>
-text{font-family:ui-monospace,SFMono-Regular,Consolas,monospace}
-.signal{stroke-dasharray:7 12;animation:flow 5s linear infinite}
-.orbit{transform-origin:787px 168px;animation:spin 24s linear infinite}
-.reverse{animation-direction:reverse;animation-duration:32s}
-.cursor{animation:blink 1.2s steps(2,end) infinite}
-.reveal{animation:type 9s steps(46,end) infinite}
-@keyframes flow{to{stroke-dashoffset:-190}}
-@keyframes spin{to{transform:rotate(360deg)}}
+text{font-family:ui-monospace,SFMono-Regular,Consolas,"Liberation Mono",monospace;font-size:16px}
+.cursor{animation:blink 1.2s steps(1,end) infinite}
 @keyframes blink{50%{opacity:0}}
-@keyframes type{0%,8%{width:0}50%,95%{width:590px}100%{width:0}}
-@media(prefers-reduced-motion:reduce){.signal,.orbit,.cursor,.reveal{animation:none}}
+@media(prefers-reduced-motion:reduce){.cursor{animation:none}}
 </style>
-<rect x="1" y="1" width="958" height="338" rx="20" fill="#0d1117" stroke="#303b4c"/>
-<rect x="2" y="2" width="956" height="336" rx="20" fill="url(#grid)"/>
-<ellipse cx="780" cy="170" rx="230" ry="180" fill="url(#glow)"/>
-<path d="M1 49H959" stroke="#303b4c"/>
-<circle cx="26" cy="25" r="5" fill="#ff7b86"/><circle cx="45" cy="25" r="5" fill="#e8c87a"/><circle cx="64" cy="25" r="5" fill="#73e2bb"/>
-<text x="91" y="30" font-size="12" fill="#a4b0c1">vimal@workbench ~</text>
-<text x="48" y="93" font-size="12" letter-spacing="3" fill="#73e2bb">LEARN / BUILD / REPEAT</text>
-<text x="45" y="155" font-size="48" font-weight="700" fill="#f0f3fa">Hey, I'm Vimal.</text>
-<text x="48" y="192" font-size="22" fill="#c4b5fd">Curiosity first. Code follows.</text>
-<g clip-path="url(#type)"><text x="48" y="237" font-size="15" fill="#a4b0c1">&gt; exploring AI. building tools. figuring it out.</text></g>
-<path class="cursor" d="M48 257h10" stroke="#73e2bb" stroke-width="3"/>
-<g fill="none" stroke="#3c355a"><circle cx="787" cy="168" r="103"/><circle cx="787" cy="168" r="74"/><path d="M652 168H922M787 62V274"/></g>
-<circle class="signal" cx="787" cy="168" r="103" fill="none" stroke="#8873c6"/>
-<g class="orbit"><circle cx="787" cy="65" r="6" fill="#73e2bb"/><circle cx="787" cy="271" r="4" fill="#c4b5fd"/></g>
-<g class="orbit reverse"><circle cx="861" cy="168" r="5" fill="#c4b5fd"/></g>
-<rect x="748" y="129" width="78" height="78" rx="23" fill="#141e28" stroke="#73e2bb"/>
-<text x="787" y="178" text-anchor="middle" font-size="28" fill="#73e2bb">&lt;/&gt;</text>
-<path class="signal" d="M48 294H912" fill="none" stroke="#417e72"/>
-<text x="48" y="320" font-size="10" letter-spacing="2" fill="#a4b0c1">CODEBYVIMAL</text>
-<text x="912" y="320" text-anchor="end" font-size="10" letter-spacing="2" fill="#a4b0c1">ALWAYS A WORK IN PROGRESS</text>
+<rect x=".5" y=".5" width="879" height="175" rx="6" fill="#0d1117" stroke="#30363d"/>
+<text x="26" y="38" fill="#8b949e">vimal@linux:~$ <tspan fill="#e6edf3">whoami</tspan></text>
+<text x="26" y="70" fill="#e6edf3">Vimal Prasath / codebyvimal</text>
+<text x="26" y="102" fill="#8b949e">learning AI · building tools · linux</text>
+<text x="26" y="146" fill="#8b949e">vimal@linux:~$</text>
+<rect class="cursor" x="170" y="132" width="9" height="18" fill="#b7c3b0"/>
 </svg>
