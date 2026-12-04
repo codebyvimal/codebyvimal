@@ -1,8 +1,8 @@
 ```text
 +------------------------------------------+
-| vimal@linux:~$ whoami                     |
+| vimal@linux:~$ whoami                    |
 |                                          |
-| Vimal Prasath / codebyvimal               |
+| Vimal Prasath / codebyvimal              |
 | learning AI. building tools.             |
 +------------------------------------------+
 ```
